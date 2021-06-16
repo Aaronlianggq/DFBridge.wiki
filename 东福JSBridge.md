@@ -54,9 +54,12 @@ code值
 ## API
 
 ### 1. DFWAPP
-##### 1.1 appGetAppInfo （获取 app 信息）
 
-参数：callback : function(res){}
+#### 1.1 appGetAppInfo （获取 app 信息）
+
+参数：无
+
+回调：callback [function(res){}]
 
 ```
 res = {
@@ -69,6 +72,65 @@ res = {
 
 ```
 
-
 使用：dfwAppclass.DFWApp.appGetAppInfo( function(res) {
+
 })
+
+#### 1.2 appBackToHome （退回首页）
+
+参数：无
+
+回调：无
+
+使用：dfwAppclass.DFWApp.appBackToHome()
+
+#### 1.3 appBackToStorehome
+
+参数：无
+
+回调：无   
+	
+使用：dfwAppclass.DFWApp.appBackToStorehome()
+
+#### 1.4 appGetAuthorizedStatus
+
+参数：param [object]
+
+```
+{
+    type : 'camera'  //授权类型 （必填）
+}
+type可选值
+    'camera'      相机权限
+    'microphone'  麦克风
+    'location'    定位
+```
+
+回调：callback [function(res){}]
+```
+res = {
+  code: '0' //状态码    0表示授权成功，其他授权失败
+}
+```
+
+使用：
+var params = {
+
+'type': 'camera'
+
+}
+
+dfwAppclass.DFWApp.appGetAuthorizedStatus(params, function(respData){
+
+  var code = respData.code
+
+})
+
+#### 1.5 appGoSystemSetting (跳转系统app的设置页) 
+
+参数：无
+
+回调：无   
+	
+使用：dfwAppclass.DFWApp.appGoSystemSetting()
+
