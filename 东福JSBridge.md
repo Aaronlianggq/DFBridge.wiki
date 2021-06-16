@@ -6,19 +6,19 @@
 
 ## URL参数替换规则
 
-1. debug模式
+> debug模式
 在正式包的情况下开启debug模式，只需要在入口url的链接中加入  debug=true  ，
 app端只要检测到该字符串，就会开启debug模式
 
-2. 无缓存模式
+> 无缓存模式
 在正式包的情况下开启无缓存模式，只需要在入口url的链接中加入  noCache=true  ，
 app端只要检测到该字符串，就会开启无缓存模式模式
 
-3. 隐藏标题栏
+> 隐藏标题栏
 从app进入H5页面想要隐藏title栏的时候，只需要在入口url的链接中加入  hideTitle=true ，
 app端只要检测到该字符串，就会隐藏title
 
-4. 参数替换规则
+> 参数替换规则
 有些参数，需要从url中动态设置，只需要在url中加入固定占位符即可，app根据相关的规则设置数据 
 
 例：http://www.baidu.com/?union=$company&city=$cityId 
@@ -52,3 +52,23 @@ code值
 ```
 
 ## API
+
+### 1. DFWAPP
+##### 1.1 appGetAppInfo （获取 app 信息）
+
+参数：callback : function(res){}
+
+```
+res = {
+  code: '0', //状态码
+  data:{
+    String appVersionName,          //app版本名
+    String appVersionCode,          //app版本号
+  }
+}
+
+```
+
+
+使用：dfwAppclass.DFWApp.appGetAppInfo( function(res) {
+})
