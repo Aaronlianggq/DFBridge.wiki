@@ -102,6 +102,7 @@ res = {
 }
 type可选值
     'camera'      相机权限
+    'photo'       相册权限
     'microphone'  麦克风
     'location'    定位
 ```
