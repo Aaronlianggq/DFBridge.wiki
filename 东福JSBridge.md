@@ -92,7 +92,7 @@ res = {
 	
 使用：dfwAppclass.DFWApp.appBackToStorehome()
 
-#### 1.4 appGetAuthorizedStatus
+#### 1.4 appGetAuthorizedStatus (获取app相关授权状态)  
 
 参数：param [object]
 
